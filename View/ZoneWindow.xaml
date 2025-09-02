@@ -1,0 +1,370 @@
+﻿<Window x:Class="UniverseGenerator.View.ZoneWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UniverseGenerator.View"
+        mc:Ignorable="d"
+        Title="ZoneWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition/>
+            <RowDefinition Height="30"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock 
+            Grid.Row ="0" Grid.Column="0" Grid.ColumnSpan="3" Text="CustomBuildingConfigClass" FontSize="30" VerticalAlignment="Center" HorizontalAlignment="Center">
+        </TextBlock>
+
+        <TextBlock 
+            Grid.Row ="6" Grid.ColumnSpan="3" Text="@2025, Govnosoft limited, All rights reserved" FontSize="10" VerticalAlignment="Center" HorizontalAlignment="Center">
+        </TextBlock>
+        <Button Grid.Row="0" Grid.Column="2" Height="30" Width="40" Content="Hide" Click="Button_Click_1" HorizontalAlignment="Right" >
+
+        </Button>
+
+        <Button Grid.Row="0" Grid.Column="0" Height="30" Width="40" Content="Save"  HorizontalAlignment="Left" >
+
+        </Button>
+
+        <ScrollViewer Grid.Row="1">
+            <StackPanel>
+                <Grid Height="2000">
+                    <Grid.RowDefinitions>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="100"/>
+                        <ColumnDefinition Width="200"/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <TextBlock Grid.Row="0"  Text="ZoneId">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="1"  Text="TerrainType">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="2"  Text="MirrorZoneId">
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="3" Text="DwellingGenerationConfig" >
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="4"  Text="MineGenerationConfig">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="5"  Text="AbandonedMines">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="6"  Text="UpgBuildingsDensity">
+                    </TextBlock>
+
+
+                    <TextBlock Grid.Row="7"  Text="TreasureDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="8"  Text="TreasureChestDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="9"  Text=" Prisons">
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="10" Text="TownGuardStrenght" >
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="11"  Text="ShopPoints">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="12"  Text=" ShrinePoints">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="13"  Text="LuckMoralBuildingsDensity">
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="14" Text="ResourceBuildingsDensity" >
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="15"  Text="TreasureBuildingPoints">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="16"  Text="TreasureBlocksTotalValue">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="17"  Text="DenOfThieves">
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="18" Text="RedwoodObservatoryDensity" >
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="19"  Text="Size">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="20"  Text="Town">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="21"  Text="ZoneStartPointX">
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="22" Text="ZoneStartPointY" >
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="23"  Text="MainTownStartPointX">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="24"  Text="MainTownStartPointY">
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="25" Text="MainTownRotationDirection" >
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="26" Text="TreasureBlocksScalingFromTownDist" >
+                    </TextBlock>
+
+                    <TextBlock  Grid.Row="27" Text="DistBetweenTreasureBlocks" >
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="0"  Grid.Column="2" Text="Description of ZoneId">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="1"  Grid.Column="2" Text="Description of TerrainType">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="2"  Grid.Column="2" Text="Description of MirrorZoneId">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="3"  Grid.Column="2" Text="Description of DwellingGenerationConfig">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="4"  Grid.Column="2" Text="Description of MineGenerationConfig">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="5"  Grid.Column="2" Text="Description of AbandonedMines">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="6"  Grid.Column="2" Text="Description of UpgBuildingsDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="7"  Grid.Column="2" Text="Description of TreasureDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="8"  Grid.Column="2" Text="Description of TreasureChestDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="9"  Grid.Column="2" Text="Description of  Prisons">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="10"  Grid.Column="2" Text="Description of TownGuardStrenght">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="11"  Grid.Column="2" Text="Description of ShopPoints">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="12"  Grid.Column="2" Text="Description of ShrinePoints">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="13"  Grid.Column="2" Text="Description of LuckMoralBuildingsDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="14"  Grid.Column="2" Text="Description of ResourceBuildingsDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="15"  Grid.Column="2" Text="Description of TreasureBuildingPoints">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="16"  Grid.Column="2" Text="Description of TreasureBlocksTotalValue">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="17"  Grid.Column="2" Text="Description of DenOfThieves">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="18"  Grid.Column="2" Text="Description of RedwoodObservatoryDensity">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="19"  Grid.Column="2" Text="Description of Size">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="20"  Grid.Column="2" Text="Description of Town">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="21"  Grid.Column="2" Text="Description of ZoneStartPointX">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="22"  Grid.Column="2" Text="Description of ZoneStartPointY">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="23"  Grid.Column="2" Text="Description of MainTownStartPointX">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="24"  Grid.Column="2" Text="Description of MainTownStartPointY">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="25"  Grid.Column="2" Text="Description of MainTownRotationDirection">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="26"  Grid.Column="2" Text="Description of TreasureBlocksScalingFromTownDist">
+                    </TextBlock>
+
+                    <TextBlock Grid.Row="27"  Grid.Column="2" Text="Description of DistBetweenTreasureBlocks">
+                    </TextBlock>
+
+                    <TextBox Grid.Row="0" Grid.Column="1"  Text="{Binding ZoneIdData}">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="1" Grid.Column="1"  Text="{Binding ObjectValue}">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="2" Grid.Column="1" Text="{Binding MirrorZoneIdData}" >
+                    </TextBox>
+
+                    <TextBox Name="GuardStrenght" Grid.Row="3" Grid.Column="1"  Text="{Binding OblectGuardStrenght}" >
+                    </TextBox>
+
+                    <TextBox  Grid.Row="5" Grid.Column="1"  Text="{Binding AbandonnedMinesMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="5" Grid.Column="1"  Text="{Binding AbandonnedMinesMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="6" Grid.Column="1"  Text="{Binding UpgBuildingDencityMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="6" Grid.Column="1"  Text="{Binding UpgBuildingDencityMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="7" Grid.Column="1"  Text="{Binding TreasureDensityMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="7" Grid.Column="1"  Text="{Binding TreasureDensityMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="8" Grid.Column="1"  Text="{Binding treasureChestDensityMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="8" Grid.Column="1"  Text="{Binding treasureChestDensityMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="9" Grid.Column="1"  Text="{Binding PrisonsMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="9" Grid.Column="1"  Text="{Binding PrisonsMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="10" Grid.Column="1"  Text="{Binding TownGuardStrenghtMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="10" Grid.Column="1"  Text="{Binding TownGuardStrenghtMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="11" Grid.Column="1"  Text="{Binding ShopPointsMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="11" Grid.Column="1"  Text="{Binding ShopPointsMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="12" Grid.Column="1"  Text="{Binding  ShrinePointsMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="12" Grid.Column="1"  Text="{Binding  ShrinePointsMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="13" Grid.Column="1"  Text="{Binding  LuckMoralBuildingsDensityMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="13" Grid.Column="1"  Text="{Binding  LuckMoralBuildingsDensityMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="14" Grid.Column="1"  Text="{Binding ResourceBuildingsDensityMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="14" Grid.Column="1"  Text="{Binding ResourceBuildingsDensityMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="15" Grid.Column="1"  Text="{Binding TreasureBuildingPointsMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="15" Grid.Column="1"  Text="{Binding TreasureBuildingPointsMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="16" Grid.Column="1"  Text="{Binding TreasureBlocksTotalValueMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="16" Grid.Column="1"  Text="{Binding TreasureBlocksTotalValueMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="17" Grid.Column="1"  Text="{Binding DenOfThievesMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="17" Grid.Column="1"  Text="{Binding DenOfThievesMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="18" Grid.Column="1"  Text="{Binding RedwoodObservatoryDensityMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="18" Grid.Column="1"  Text="{Binding RedwoodObservatoryDensityMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="19" Grid.Column="1"  Text="{Binding SizeMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="19" Grid.Column="1"  Text="{Binding SizeMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox Grid.Row="20" Grid.Column="1" Text="{Binding TownData}">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="21" Grid.Column="1"  Text="{Binding ZoneStartPointXMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="21" Grid.Column="1"  Text="{Binding ZoneStartPointXMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="22" Grid.Column="1"  Text="{Binding ZoneStartPointYMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="22" Grid.Column="1"  Text="{Binding ZoneStartPointYMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="23" Grid.Column="1"  Text="{Binding MainTownStartPointXMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="23" Grid.Column="1"  Text="{Binding MainTownStartPointXMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="24" Grid.Column="1"  Text="{Binding MainTownStartPointYMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="24" Grid.Column="1"  Text="{Binding MainTownStartPointYMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox  Grid.Row="25" Grid.Column="1"  Text="{Binding MainTownRotationDirectionMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="25" Grid.Column="1"  Text="{Binding MainTownRotationDirectionMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+                    <TextBox Grid.Row="26" Grid.Column="1" Text="{Binding TreasureBlocks}"> 
+                    </TextBox>
+
+                    <TextBox  Grid.Row="27" Grid.Column="1"  Text="{Binding DistBetweenTreasureBlocksMin}" Height="30" VerticalAlignment="Top" >
+                    </TextBox>
+                    <TextBox  Grid.Row="27" Grid.Column="1"  Text="{Binding DistBetweenTreasureBlocksMax}" Height="30" VerticalAlignment="Bottom">
+                    </TextBox>
+
+
+
+
+
+                </Grid>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Window>
